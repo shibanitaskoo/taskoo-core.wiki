@@ -1,1 +1,2 @@
-Welcome to the taskoo-core wiki!
+Task is the building block and heart of the `taskoo-core` api.
+
